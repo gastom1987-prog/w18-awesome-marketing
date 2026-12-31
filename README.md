@@ -325,6 +325,8 @@ Why am I turning my bookmarks into a public repo? The problem with marketing rel
 - [Letter to a new Startup CMO](https://www.lenmarkidan.com/members/posts/46760-letter-to-a-new-startup-cmo)
 
 
+- [WareRushAI](https://warerushai.com) - Omnichannel European e-commerce platform combining a unified CS inbox with AI reply suggestions and automated parcel tracking / uncollected-parcel alerts across 60+ EU couriers.
+
 # Tweets
 
 - [When doing customer research, don't ask your customer for their OPINION — get them to tell you STORIES.](https://twitter.com/KateBour/status/1292101482293211137)
