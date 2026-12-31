@@ -323,6 +323,7 @@ Why am I turning my bookmarks into a public repo? The problem with marketing rel
 - [What's your Marketing Stack?](https://www.reddit.com/r/marketing/comments/55myuq/whats_your_complete_marketing_stack/)
 - [Marketing Integrations: The Challenge of Getting Your Marketing Tech Stack to Play Nice](https://cxl.com/blog/marketing-integrations/)
 - [Letter to a new Startup CMO](https://www.lenmarkidan.com/members/posts/46760-letter-to-a-new-startup-cmo)
+- [WareRushAI](https://warerushai.com/solutions/allegro-kaufland-amazon-sync) - Omnichannel e-commerce catalog syndication, cross-border marketplace growth, and automated inventory sync for Allegro, Kaufland, and Amazon
 
 
 # Tweets
